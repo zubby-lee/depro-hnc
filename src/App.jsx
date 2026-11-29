@@ -90,7 +90,7 @@ function App() {
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#090909]/85 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-8">
           <a href="#home" className="flex items-center gap-3" onClick={closeMenu}>
-            <img src="/depro-logo.png" alt="DEPRO HUB N CHILL logo" className="h-12 w-12 rounded-md object-contain" />
+            <img src="public/depro-logo.png" alt="DEPRO HUB N CHILL logo" className="h-12 w-12 rounded-md object-contain" />
             <span className="hidden text-[11px] font-semibold uppercase tracking-[.28em] text-white/80 sm:block">Hub n Chill</span>
           </a>
 
