@@ -90,7 +90,7 @@ function App() {
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#090909]/85 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-8">
           <a href="#home" className="flex items-center gap-3" onClick={closeMenu}>
-            <img src="dist/depro-logo.png" alt="DEPRO HUB N CHILL logo" className="h-12 w-12 rounded-md object-contain" />
+            <img src="public/depro-logo.png" alt="DEPRO HUB N CHILL logo" className="h-12 w-12 rounded-md object-contain" />
             <span className="hidden text-[11px] font-semibold uppercase tracking-[.28em] text-white/80 sm:block">Hub n Chill</span>
           </a>
 
@@ -259,7 +259,7 @@ function App() {
 
       <footer className="bg-[#070707] px-5 py-10 sm:px-8">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 text-center sm:flex-row sm:text-left">
-          <div className="flex items-center gap-3"><img src="dist/depro-logo.png" alt="" className="h-12 w-12 rounded object-contain" /><div><p className="font-display text-lg">DEPRO HUB N CHILL</p><p className="text-[9px] uppercase tracking-[.2em] text-white/40">Your night. Your vibe.</p></div></div>
+          <div className="flex items-center gap-3"><img src="public/depro-logo.png" alt="" className="h-12 w-12 rounded object-contain" /><div><p className="font-display text-lg">DEPRO HUB N CHILL</p><p className="text-[9px] uppercase tracking-[.2em] text-white/40">Your night. Your vibe.</p></div></div>
           <p className="text-[10px] text-white/35">© {new Date().getFullYear()} DEPRO HUB N CHILL. All rights reserved.</p>
           <a href="https://www.instagram.com/depro_hub_n_chill/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-xs text-white/60 transition hover:text-[#e8c66a]"><Instagram size={16} /> Follow on Instagram</a>
         </div>
